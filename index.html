@@ -1,0 +1,509 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+   
+    <meta name="description" content="Explore the fascinating story of Sigiriya, the Lion Rock of Sri Lanka. Learn about its history, architecture, and cultural significance.">
+    <title>The Story of Sigiriya</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+    <style>
+        .container {
+            position: relative;
+        }
+
+        .img-fluid {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            background-color: #f8f9fa;
+            color: #343a40;
+        }
+        .hero {
+            background: url("sigiriya.jpg") no-repeat center center/cover;
+            height: 70vh;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .hero h1 {
+            font-family: 'Merriweather', serif;
+            font-size: 2rem;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 6px 16px;
+        }
+        .content-section {
+            padding: 60px 20px;
+        }
+        .content-section h2 {
+            font-family: 'Merriweather', serif;
+            margin-bottom: 20px;
+        }
+        .image-gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+        .image-gallery img:hover {
+            transform: scale(1.05);
+        }
+        footer {
+            background-color: #343a40;
+            color: #ffffff;
+            padding: 20px 0;
+            text-align: center;
+        }
+        footer a {
+            color: #f8d86e;
+            text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        .card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-top {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-bottom: 1px solid #eaeaea;
+}
+
+.card-body {
+    padding: 15px;
+    text-align: center;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.card-text {
+    color: #555;
+    font-size: 1rem;
+    line-height: 1.6;
+    
+}
+
+.row {
+    margin-top: 15px;
+}
+.logo {
+    max-height: 40px; /* Adjust the size as needed */
+    display: block;
+    transition-duration: inherit;
+
+
+}
+
+
+
+
+
+/* Style for the activity grid */
+.activity-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.activity-item {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    background-color: #fff;
+}
+
+.activity-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.activity-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid #ddd;
+}
+
+.activity-info {
+    padding: 15px;
+}
+
+.activity-info h3 {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.activity-info p {
+    font-size: 1rem;
+    color: #555;
+    margin: 0;
+}
+.navbar {
+    padding: 0.01px;
+    stroke-opacity: inherit;
+
+}
+
+.navbar-nav {
+            margin-left: auto;
+            margin-right: auto;}
+
+.activity-grid {
+    display: flex; /* Use flexbox to layout the items */
+    flex-wrap: wrap; /* Allows items to wrap on smaller screens */
+    gap: 20px; /* Add space between activity items */
+    justify-content: center; /* Center the items horizontally */
+}
+
+.activity-item {
+    display: flex;
+    flex-direction: row; /* Place the image and text side by side */
+    align-items: center; /* Vertically center the content */
+    gap: 20px; /* Space between the image and the text */
+    border: 2px solid #ddd; /* Optional: border for better visualization */
+    border-radius: 8px; /* Optional: rounded corners */
+    padding: 10px;
+    background-color: #fff; /* Background color for the activity item */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional: subtle shadow */
+    max-width: 1480px; /* Optional: limit the maximum width */
+    transition: transform 0.3s ease-in-out; /* Smooth hover effect */
+}
+
+.activity-item:hover {
+    transform: scale(1.05); /* Slightly enlarge the item on hover */
+}
+
+.activity-item img {
+    width: 540px; /* Fixed width for the image */
+    height: 360px; /* Maintain aspect ratio */
+    border-radius: 8px; /* Optional: rounded corners for the image */
+}
+
+.activity-info {
+    flex: 1; /* Allow the text to take the remaining space */
+}
+
+.activity-info h3 {
+    margin: 0 0 10px 0; /* Adjust the margin for the heading */
+    font-size: 1.2rem; /* Slightly larger font size */
+    color: #333; /* Dark color for the heading */
+}
+
+.activity-info p {
+    font-size: 1rem;
+    color: #666; /* Lighter color for the text */
+    line-height: 1.5; /* Improve text readability */   
+
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+    .activity-item {
+        flex-direction: column; /* Stack image and text vertically */
+        align-items: flex-start; /* Align content to the left */
+        padding: 15px;
+    }
+
+    .activity-item img {
+        flex: 1 1 calc(33.333% - 20px); /* 3 columns layout */
+        width: 100%; /* Full width for the image */
+        height: auto; /* Maintain aspect ratio */
+        max-width: 400px; /* Limit max width to prevent image from becoming too large */
+        margin-bottom: 10px; /* Add space between image and text */
+    }
+
+    .activity-info h3 {
+        font-size: 1.1rem; /* Adjust font size for small screens */
+    }
+
+    .activity-info p {
+        font-size: 0.95rem; /* Adjust font size for readability */
+    }
+}
+
+@media (max-width: 480px) {
+    .activity-info h3 {
+        font-size: 1rem; /* Adjust font size for very small screens */
+    }
+
+    .activity-info p {
+        font-size: 0.9rem; /* Adjust font size for very small screens */
+    }
+}
+
+
+
+
+
+/* Default (desktop view) */
+.responsive-video {
+    width: 620px;
+    height: 360px;
+    object-fit: cover; /* Ensures the video covers the set dimensions without stretching */
+}
+
+/* Mobile view adjustments */
+@media (max-width: 768px) {
+    .responsive-video {
+        width: 100%;   /* Full width on mobile */
+        height: auto;  /* Adjust height based on aspect ratio */
+    }
+}
+
+
+    </style>
+</head>
+<body>
+
+
+    
+
+
+
+    <!-- Modern Navbar -->
+    <nav class= "navbar navbar-expand-lg navbar-dark bg-dark navbar-custom fixed-top hover ">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="wesmuna.png" alt="Sigiriya Logo"  class="logo"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#hero">Top</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#history">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#architecture">Architecture</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#activities">Activities & Tours</a>
+                    </li>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="history.html">History</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Gallery</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+
+    <div id="hero" class="hero">
+        <h1>SIGIRIYA,SRILANKA</h1>
+       
+
+       
+    </div>
+   
+    <div id="history" class="container content-section">
+        <div class="row">
+            <div class="col-lg-6">
+                <h2>A Glimpse Into History</h2>
+                <p>Sigiriya, also known as the Lion Rock, is an ancient rock fortress located in the Matale District of Sri Lanka. This UNESCO World Heritage Site is renowned for its stunning frescoes, intricate gardens, and historical significance. Built by King Kashyapa in the 5th century CE, Sigiriya served as a royal palace and a defensive stronghold.</p>
+                <p>The site offers a unique combination of natural and man-made beauty, blending artistic elements with strategic architecture. The breathtaking view from the summit of the rock draws visitors from around the globe.</p>
+            </div>
+            <div class="col-lg-6">
+                <div class="container">
+                    <video class="responsive-video" autoplay loop muted>
+                        <source src="sigiriya_video1.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="architecture" class="container content-section">
+        <h2>Architectural Marvel</h2>
+        <p>Sigiriya's design showcases advanced engineering and artistic expertise. The water gardens, moats, and terraced gardens exemplify ancient hydrological engineering. The frescoes, known as the "Sigiriya Maidens," depict beautiful figures painted on the rock face, offering a glimpse into the artistry of the time.</p>
+    </div>
+
+    <div id="visit" class="container content-section">
+        <h2>Visit Sigiriya</h2>
+        <p>Today, Sigiriya is a must-visit destination for travelers to Sri Lanka. Whether you are a history enthusiast, a nature lover, or an adventurer, this iconic landmark promises an unforgettable experience. Climbing the rock and exploring its surrounding areas allow visitors to step back in time and marvel at its grandeur.</p>
+    </div>
+
+
+   
+    <div id="architecture" class="container content-section">
+        <h2>Activities & Tours</h2>
+        <p>Discover the best activities and tours near Sigiriya. Whether you’re an adventure lover or a history enthusiast, these experiences are perfect for you.</p>
+    
+        <div id="activities" class="activity-grid" >
+            <!-- Activity 1 -->
+            <div class="activity-item">
+                <img src="pidurangala.jpg" alt="Sunset at Pidurangala">
+                <div class="activity-info">
+                    <h3>Sunset at Pidurangala</h3>
+                    <p>Enjoy the serene beauty of the sunset at Pidurangala, located just across from Sigiriya Rock.</p>
+                </div>
+            </div>
+    
+            <!-- Activity 2 -->
+            <div class="activity-item">
+                <img src="village tour 2.jpg" alt="Village Tour">
+                <div class="activity-info">
+                    <h3>Village Tour</h3>
+                    <p>Habarana, a charming town in the heart of Sri Lanka, offers a unique opportunity to experience the country’s rural lifestyle. you can submerge yourself in the simplicity and charm of traditional Sri Lankan village life. Located in the heart of the island, Habarana is an ideal base for exploring the ancient cities and natural wonders of the region, but its village tours offer a unique insight into the day-to-day lives of the local people.</p>
+                </div>
+            </div>
+    
+            <!-- Activity 3 -->
+            <div class="activity-item">
+                <img src="safari.jpg" alt="Wildlife Safari">
+                <div class="activity-info">
+                    <h3>Wildlife Safari</h3>
+                    <p>Explore Minneriya or Kaudulla National Park for a safari adventure. Witness wild elephants and other exotic animals in their natural habitat.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+        <div id="architecture" class="container content-section">
+        <h2>Famous Hotels Near Sigiriya</h2>
+        <div class="row">
+            <!-- Hotel 1 -->
+            <div class="col-md-4">
+                <div class="card mb-4 shadow-sm">
+                    <img src="sigiriya hotel 1.jpg" class="card-img-top" alt="Hotel Name 1">
+                    <div class="card-body">
+                        <h5 class="card-title">Water Garden Sigiriya</h5>
+                        <p class="card-text">With Sigiriya Rock and a lush countryside as its backdrop, Water Garden Sigiriya offers a spa and wellness center and a fitness center. The resort has an outdoor pool and offers views of the pool. Free WiFi is offered throughout the property and free private parking is available on site.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Hotel 2 -->
+            <div class="col-md-4">
+                <div class="card mb-4 shadow-sm">
+                    <img src="hotel 2.jpg" class="card-img-top" alt="Hotel Name 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Hotel Sigiriya</h5>
+                        <p class="card-text">Sigiriya is located within the Cultural Triangle of Sri Lanka, an UNESCO World Heritage Site. Featuring the best view of the Lion’s Rock, it offers an outdoor pool, restaurant and free parking.
+                        </p>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- Hotel 3 -->
+            <div class="col-md-4">
+                <div class="card mb-4 shadow-sm">
+                    <img src="heritage.jpg" class="card-img-top" alt="Hotel Name 3">
+                    <div class="card-body">
+                        <h5 class="card-title">Heritance Kandalama</h5>
+                        <p class="card-text">A tranquil retreat perched on hills, Heritance Kandalama offers panoramic views of the Sigiriya Rocks. Boasting a spectacular architecture, this unique design hotel provides 3 impressive pools and exotic activities like bird watching.</p>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- Hotel 4 -->
+            <div class="col-md-4">
+                <div class="card mb-4 shadow-sm">
+                    <img src="lodge habarana.jpg" class="card-img-top" alt="Hotel Name 4">
+                    <div class="card-body">
+                        <h5 class="card-title">Cinnamon Lodge Habarana</h5>
+                        <p class="card-text">Located amid green forests, the Cinnamon Lodge Habarana offers air-conditioned rooms with a private balcony. The hotel features a large outdoor pool, a butterfly garden and 3 dining options.
+                        </p>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- Hotel 5 -->
+            <div class="col-md-4">
+                <div class="card mb-4 shadow-sm">
+                    <img src="aliya.jpg" class="card-img-top" alt="Hotel Name 5">
+                    <div class="card-body">
+                        <h5 class="card-title">Aliya Resort and Spa - Thema Collection</h5>
+                        <p class="card-text">Aliya Resort and Spa - Thema Collection is set amidst lush tropical foliage. Located right across from Sigiriya Rock, the resort features an outdoor swimming pool, fitness center and 4 dining options. Free Wi-Fi access is available at this property.
+                        </p>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- Hotel 6 -->
+            <div class="col-md-4">
+                <div class="card mb-4 shadow-sm">
+                    <img src="vilage habarana.jpg" class="card-img-top" alt="Hotel Name 6">
+                    <div class="card-body">
+                        <h5 class="card-title">Habarana Village by Cinnamon</h5>
+                        <p class="card-text">Offering bungalow-style rooms surrounded by greenery, Habarana VIllage by Cinnamon is a 15-minute drive from Minneriya National Park. The hotel features an outdoor pool and facilities for tennis, volleyball and badminton.
+
+                            Habarana VIllage by Cinnamon is an hour’s drive from Sri Lanka’s Cultural Triangle. Driving from Bandaranaike International Airport takes 6 hours.</p>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+    <div id="gallery" class="container content-section image-gallery">
+        <h2>Gallery</h2>
+        <div class="row">
+            <div class="col-md-4 position-relative">
+                <img src="bitisituwam.jpg" alt="Sigiriya Frescoes">
+                
+            </div>
+            <div class="col-md-4">
+                <img src="lion foot.jpg" alt="Lion's Paw Staircase">
+            </div>
+            <div class="col-md-4">
+                <img src="waterpark.jpg" alt="Water Gardens">
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 The Story of Sigiriya | Designed by [Amila Nuwan]</p>
+        <p><a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
